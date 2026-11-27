@@ -1,0 +1,46 @@
+{
+  "name": "@mnemosyne-plugins/prospection-crm",
+  "displayName": "ProspectionCRM",
+  "version": "0.1.0",
+  "vendor": "Mnemosyne OS",
+  "category": "Productivity",
+  "icon": "icon.svg",
+  "description": "Find companies to contact in official company registries, country by country, and follow each one in your own pipelines. No message leaves without your approval. Your files, on your machine. Free during early access; a Mnemosyne OS licence will be required soon.",
+  "descriptionI18n": {
+    "en": "Find companies to contact in official company registries, country by country, and follow each one in your own pipelines. No message leaves without your approval. Your files, on your machine. Free during early access; a Mnemosyne OS licence will be required soon.",
+    "fr": "Trouver des entreprises à contacter dans les registres officiels, pays par pays, et suivre chacune dans vos propres pipelines. Aucun message ne part sans votre accord. Vos fichiers, sur votre machine. Gratuite pendant l'accès anticipé ; une licence Mnemosyne OS sera prochainement requise.",
+    "es": "Encontrar empresas a las que contactar en los registros oficiales, país por país, y seguir cada una en tus propios embudos. Ningún mensaje sale sin tu aprobación. Tus archivos, en tu equipo. Gratis durante el acceso anticipado; próximamente se requerirá una licencia de Mnemosyne OS."
+  },
+  "keywords": [
+    "prospecting",
+    "crm",
+    "pipeline",
+    "b2b",
+    "companies",
+    "leads"
+  ],
+  "permissions": [
+    "dialog:open",
+    "agenda:write",
+    "vault:read",
+    "model:infer",
+    "places:lookup",
+    "mail:send",
+    "mail:inbound"
+  ],
+  "updateStrategy": "git",
+  "entrypoints": {
+    "renderer": "index.html"
+  },
+  "widgets": [
+    {
+      "id": "prospection-crm-main",
+      "icon": "🎯",
+      "name": "ProspectionCRM",
+      "route": "index.html",
+      "defaultWidth": 1200,
+      "defaultHeight": 800
+    }
+  ],
+  "agentActions": []
+}
